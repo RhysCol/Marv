@@ -1,0 +1,3 @@
+plain/
+*.json
+!build/.staticrypt.json
